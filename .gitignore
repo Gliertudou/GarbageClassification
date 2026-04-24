@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Model files (too large for GitHub, use Git LFS or external hosting)
+backend/models/*.pt
+backend/models/*.pth
+backend/models/*.onnx
+!backend/models/.gitkeep
+
+# Frontend build output (can be rebuilt with npm run build)
+frontend/dist/
+backend/frontend/
+
+# Node.js
+node_modules/
+frontend/node_modules/
+
+# Logs
+*.log
+
+# Test files
+backend/_test.jpg
+backend/_test_b64.txt
+
+# Environment
+.env

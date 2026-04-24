@@ -1,0 +1,6 @@
+{
+  "port": 5000,
+  "conf_thres": 0.25,
+  "iou_thres": 0.45,
+  "model_path": "models/best.pt"
+}
